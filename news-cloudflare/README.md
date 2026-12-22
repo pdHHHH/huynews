@@ -71,3 +71,6 @@ Chỉ sau khi NIC.eu.org phê duyệt và zone Cloudflare ở trạng thái **Ac
 - https://developers.cloudflare.com/d1/get-started/
 - https://developers.cloudflare.com/workers/static-assets/
 - https://developers.cloudflare.com/workers/wrangler/configuration/
+## Deployment
+
+Deployed using Cloudflare Workers and D1 Database.
